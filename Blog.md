@@ -2,7 +2,7 @@
 
 Welcome to the Lacspace Blog, your source for insights, updates, and articles on a wide range of topics related to technology, business, and innovation. Our Blogger, Eallen Karna, brings you valuable information and thought-provoking content.
 
-![Lacspace Blog](Insert-Image-URL-Here)
+[Lacspace Articles](https://thelacspace.blogspot.com)
 
 ## Explore Our Latest Posts
 
