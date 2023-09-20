@@ -2,7 +2,7 @@
 
 Meet Eallen Karna, the visionary founder of Lacspace. With a passion for technology and a commitment to innovation, Eallen has played a pivotal role in shaping Lacspace into a leading IT solutions provider.
 
-![Eallen Karna]()
+![Eallen Karna](https://drive.google.com/uc?id=1U_gFJqf4CzVz4Otm_6LIVYATLEXUoEnF)
 
 ## Visionary Founder
 
