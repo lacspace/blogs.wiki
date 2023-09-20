@@ -4,7 +4,7 @@ Meet the visionary leader behind Lacspace: Eallen Karna. His dedication, experti
 
 ## Eallen Karna
 
-![Eallen Karna](Insert-Image-URL-Here)
+![Eallen Karna](https://drive.google.com/uc?id=1U_gFJqf4CzVz4Otm_6LIVYATLEXUoEnF)
 
 Eallen Karna is the founder of Lacspace, and his journey in the world of technology and innovation has been nothing short of remarkable. Let's delve into his background and contributions:
 
@@ -30,4 +30,4 @@ Eallen Karna's leadership has been instrumental in Lacspace's journey to digital
 
 Choose Lacspace for a partnership that's driven by vision and expertise.
 
-![Lacspace Logo](https://drive.google.com/file/d/13uqLfAMCumjclvj0yQxJ78ha529UNB8E/view?usp=sharing)
+![Lacspace Logo](https://drive.google.com/uc?id=13uqLfAMCumjclvj0yQxJ78ha529UNB8E)
